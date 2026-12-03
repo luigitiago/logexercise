@@ -1,0 +1,4 @@
+Prima riga
+Seconda riga
+Errore: disco pieno 
+Tutto ok
